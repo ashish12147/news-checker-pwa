@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FakeNewsFinder</title>
+    <!-- Manifest for PWA metadata -->
+    <link rel="manifest" href="manifest.json">
+    <!-- App icon for browsers and bookmark -->
+    <link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512x512.png">
+    <!-- External fonts and icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header with app title -->
+        <header>
+            <h1 id="app-title">FakeNewsFinder</h1>
+            <p id="tagline">Check if a news claim is real or fake</p>
+        </header>
+        <!-- Language toggle buttons -->
+        <div class="lang-toggle">
+            <button id="lang-en" class="lang-btn active">EN</button>
+            <button id="lang-hi" class="lang-btn">हिन्दी</button>
+        </div>
+        <!-- Input for news headline or claim -->
+        <textarea id="news-input" placeholder="Paste news headline or article snippet here..."></textarea>
+        <!-- API key input (optional) -->
+        <div class="apikey-container">
+            <input id="api-key" type="password" placeholder="Enter Google FactCheck API key (optional)">
+            <span class="info-text" id="apikey-info">API key helps retrieve more accurate results</span>
+        </div>
+        <!-- Button to trigger verification -->
+        <button id="check-btn" class="primary-btn">
+            <i class="fas fa-search"></i>
+            <span id="check-btn-label">Check Validity</span>
+        </button>
+        <!-- Results section -->
+        <div id="result" class="result hidden">
+            <div id="verdict" class="verdict"></div>
+            <div id="summary" class="summary"></div>
+            <div id="sources" class="sources"></div>
+        </div>
+        <!-- Footer note -->
+        <footer>
+            <p id="footer-note">Powered by Google Fact Check Tools API</p>
+        </footer>
+    </div>
+    <!-- Main script -->
+    <script src="script.js"></script>
+</body>
+</html>

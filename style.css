@@ -1,0 +1,183 @@
+/* Global styles for FakeNewsFinder PWA */
+:root {
+    --primary-color: #2E7DFF;
+    --secondary-color: #F5F8FF;
+    --background-color: #FFFFFF;
+    --text-color: #1F2937;
+    --border-radius: 12px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #eef3ff, #ffffff);
+    color: var(--text-color);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.app-container {
+    width: 95%;
+    max-width: 700px;
+    background: var(--background-color);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    border-radius: var(--border-radius);
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+#app-title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 0;
+    color: var(--primary-color);
+}
+
+#tagline {
+    font-size: 0.95rem;
+    margin-top: 4px;
+    color: #555;
+}
+
+.lang-toggle {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.lang-btn {
+    border: none;
+    background: none;
+    padding: 4px 10px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #666;
+    border-radius: 4px;
+    transition: color 0.3s ease;
+}
+
+.lang-btn.active,
+.lang-btn:hover {
+    color: var(--primary-color);
+}
+
+#news-input {
+    width: 100%;
+    min-height: 120px;
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    padding: 12px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    resize: vertical;
+    margin-bottom: 8px;
+}
+
+.apikey-container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px;
+}
+
+.apikey-container input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    font-size: 0.9rem;
+    box-sizing: border-box;
+}
+
+.info-text {
+    font-size: 0.75rem;
+    color: #777;
+    margin-top: 4px;
+}
+
+.primary-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    justify-content: center;
+    transition: background 0.3s ease;
+}
+
+.primary-btn:hover {
+    background: #1E5AC7;
+}
+
+.result {
+    margin-top: 20px;
+    padding: 16px;
+    border-radius: var(--border-radius);
+    background: var(--secondary-color);
+    border: 1px solid #e0e7ff;
+}
+
+.verdict {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.verdict.real {
+    color: #28a745;
+}
+
+.verdict.fake {
+    color: #dc3545;
+}
+
+.verdict.uncertain {
+    color: #6c757d;
+}
+
+.summary {
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.sources {
+    font-size: 0.95rem;
+}
+
+.sources a {
+    color: var(--primary-color);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.sources a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 0.75rem;
+    color: #888;
+}
+
+.hidden {
+    display: none;
+}
